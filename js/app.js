@@ -11,13 +11,13 @@ import {
 // MANTENHA O SEU OBJETO firebaseConfig REAL AQUI
 // =========================================================================
 const firebaseConfig = {
-    apiKey: "AIzaSyDPP26Dl093EeijK9YrhXKxQyrP26fvmeA",
-    authDomain: "gerenciador-tarefas-web.firebaseapp.com",
-    projectId: "gerenciador-tarefas-web",
-    storageBucket: "gerenciador-tarefas-web.firebasestorage.app",
-    messagingSenderId: "318110194186",
-    appId: "1:318110194186:web:878c26f4de45c2b3495df3"
-  };
+    apiKey: "COLE_SUA_API_KEY_AQUI",
+    authDomain: "SEU_PROJETO.firebaseapp.com",
+    projectId: "SEU_PROJETO",
+    storageBucket: "SEU_PROJETO.firebasestorage.app",
+    messagingSenderId: "000000000000",
+    appId: "1:000000000000:web:000000000000"
+};
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
