@@ -1,0 +1,7 @@
+# Ignora o arquivo real com a senha do banco de dados
+api/config.php
+
+# Arquivos temporários de sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
